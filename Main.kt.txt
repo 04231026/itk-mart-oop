@@ -1,3 +1,4 @@
 fun main() {
     println("ITK Mart System")
 }
+println("Simulasi transaksi berhasil")
